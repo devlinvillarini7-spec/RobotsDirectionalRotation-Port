@@ -1,0 +1,65 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "occularpixel.robots_directional_rotation_port",
+    "name": "Robots Directional Rotation Port",
+    "version": "v1.0.0",
+    "developer": "OccularPixel",
+    "description": "Makes robot and spider rotation behave like swing or ship. Port of lil2kki's original mod.",
+    "dependencies": {},
+    "settings": {
+        "Use bird rotation": {
+            "name": "Use bird rotation",
+            "description": "Use bird rotation instead of swing rotation.",
+            "type": "bool",
+            "default": false
+        },
+        "For all game modes": {
+            "name": "For all game modes",
+            "description": "Apply swing rotation in every game mode.",
+            "type": "bool",
+            "default": false
+        },
+        "Don't care if is On Ground": {
+            "name": "Don't care if is On Ground",
+            "description": "Apply rotation even while the player is on the ground.",
+            "type": "bool",
+            "default": false
+        },
+        "Delta Multiplier": {
+            "name": "Delta Multiplier",
+            "description": "Controls the rotation intensity.",
+            "type": "float",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 10.0,
+            "controls": {
+                "input": true,
+                "arrows": true,
+                "arrow-step": 0.01,
+                "slider": true,
+                "slider-step": 0.001
+            }
+        },
+        "Global Delta Multiplier": {
+            "name": "Global Delta Multiplier",
+            "description": "Controls the rotation intensity for other game modes.",
+            "type": "float",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 10.0,
+            "controls": {
+                "input": true,
+                "arrows": true,
+                "arrow-step": 0.01,
+                "slider": true,
+                "slider-step": 0.001
+            }
+        }
+    },
+    "resources": {
+        "sprites": []
+    }
+}
